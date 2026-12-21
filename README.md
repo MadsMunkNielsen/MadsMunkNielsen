@@ -5,8 +5,8 @@
 
 ### <div align="center">Research Assistant at Aalborg University, Department of Mathematical Sciences </div>  
 
-- 🔬 I'm researching transformer architectures and their applications in deep learning, with a focus on Bayesian methods and probabilistic modeling
-- 🛠️ I build and train models using PyTorch and TensorFlow, working across the full pipeline from statistical theory to implementation
+- 🔬 I research how new electricity futures can price and hedge renewable energy: solar PPAs with block futures, batteries with TBx futures, and hybrid solar-plus-storage PPAs with both
+- 🛠️ I build statistical models of how power prices move within the day, and turn them into contract values and hedging strategies
 
   
 
